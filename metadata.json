@@ -1,0 +1,5 @@
+{
+  "name": "Stephi's Voice Agent",
+  "description": "A multilingual voice agent for Stephanie León, a fashion business student. Ask anything about her experience, skills, and background.",
+  "requestFramePermissions": ["microphone"]
+}
